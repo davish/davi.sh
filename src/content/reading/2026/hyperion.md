@@ -26,7 +26,7 @@ society would function. Taking up headspace when I'm not reading is one of my ha
 a good book, and _Hyperion_ cleared that bar.
 
 Given all of that I don't feel like _Hyperion_ stuck the landing. The last vignette, which
-the book kept building up throughout, revealed twists along with large exposition dumps
+the book kept building up throughout, revealed twists through large exposition dumps
 that didn't feel properly set up by the preceding chapters. I think I like where Simmons
 was moving towards in the end, but he put too much emphasis on unexpected twists rather
 than building his authorial point of view through the perspectives of all his characters.
